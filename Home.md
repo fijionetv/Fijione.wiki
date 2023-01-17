@@ -1,0 +1,2 @@
+Welcome to the Fijione wiki!
+fijione is an online community that focuses on developing certain brands. We work accordingly with every vendor, task by task. We demand ourselves a high standar. Visit our homepage for more at [fijione.tv](https://www.fijione.tv).
